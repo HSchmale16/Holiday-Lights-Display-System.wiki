@@ -25,9 +25,12 @@ This is how to set up and configure the devices.
 ## Arduino
 
 There's a sketch to set up an arduino right in the repository under the arduino folder. This sketch requires the Arduino Ethernet library.
+
 1. You'll need:
     * An Arduino (UNO or MEGA)
     * An Ethernet shield the Arduino of your choice.
     * A local area network
-2. 
+2. Attach the ethernet shield to the Arduino.
+3. You'll need to modify the sketch for your network.
+
 
