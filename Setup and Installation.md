@@ -28,9 +28,11 @@ There's a sketch to set up an arduino right in the repository under the arduino 
 
 1. You'll need:
     * An Arduino (UNO or MEGA)
-    * An Ethernet shield the Arduino of your choice.
+    * An Ethernet shield for the Arduino of your choice.
     * A local area network
 2. Attach the ethernet shield to the Arduino.
 3. You'll need to modify the sketch for your network.
+4. Configure your local network to suit the settings in each sketch variant.
+5. Upload to arduino and connect arduino to light control(Relay) board.
 
 
